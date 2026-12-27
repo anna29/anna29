@@ -1,27 +1,12 @@
-### Hi there 
+# Anna Wieclaw
 
-<!--
-**anna29/anna29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computing lecturer and module leader at Middlesex University, London. I have taught programming and computing fundamentals for over a decade, leading Foundation Year and first-year modules for large, diverse cohorts.
 
-Here are some ideas to get you started:-->
+MSc Data Science (Middlesex) — dissertation on deepfake detection with CNNs and Vision Transformers. MSc Computer Science.
 
+I am now building research evidence on how AI changes skill formation and entry into technical work — and how education and policy can help people adapt without being left behind.
 
-- 🔭 I’m currently working building up my GitHub profile with data science projects.
-- 🌱 I’m learning; Exploratory Data Analysis (EDA), Machine Learning, and Artificial Intelligence, including data visualization, classification, regression, and clustering techniques.
-- 🤝 I’m looking to collaborate on data analytics and data science projects, starting with small data analysis projects as I build my way toward more advanced data science work
-- 📈 I’m also keen to learn about algorithmic trading and would love to explore projects in that area.
-- 🌐 I’m looking to help with front-end applications, ideally displaying the data-science results on a website.
-- 💬 Ask me about data-science related, and I’ll be happy to help you out. I love talking about this!
-
-
-### Background
-
-I hold a recent MSc in Data Science from Middlesex University, along with an MSc in Computer Science from years ago. With over 13 years of experience teaching programming as a lecturer at Middlesex University, my growing passion for data science is now leading me toward Artificial Intelligence and automation.
-
-To expand my expertise, I’ve been focusing on building insightful visualizations, automating tasks, and deepening my understanding of AI and data science. I continuously refine my skills by developing new ideas, designing solutions, and applying them in real-world scenarios
-
-
-### Contact me
-
-💻 To reach me, feel free to connect via LinkedIn or email!
-📧 [LinkedIn](https://www.linkedin.com/in/anna-wieclaw-b1423267/) | [Email](mailto:a.wieclaw@mdx.ac.uk) | [Visit My Web Dev Website](https://aparitybit.com/)
+- Teaching: Python and computing fundamentals, interactive learning materials
+- Tools: Python, pandas, PyTorch, Jupyter
+- Ask me about: teaching programming, AI in education, supporting students new to technical study
+- LinkedIn: https://www.linkedin.com/in/anna-wieclaw-b1423267
